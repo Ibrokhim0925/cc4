@@ -32,3 +32,18 @@ for (let product of products) {
 console.log(products)
 // products.forEach(applyCategoryDiscount);
 // console.log("Products with Promo prices:", products);
+
+// Step 4: Cusotmer specific discounts
+
+let customerTypes = ["student", "senior"];
+
+function getCustomerDiscountRate(type) {
+    if (type === "student")  {
+        return 0.05;  
+    } else if (type === "senior") {
+        return 0.07;
+    } else {
+        return 0;
+    }
+       
+}
